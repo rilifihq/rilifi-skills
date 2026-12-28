@@ -28,7 +28,7 @@ Step by step help: [rilifi.com/help/ai-apps](https://rilifi.com/help/ai-apps)
 
 ## What data it uses
 
-The skills are text only. They run no code and send nothing by themselves. When you ask Claude to make or read something, Claude uses the RiLiFi connector at `https://api.rilifi.com/mcp` with your RiLiFi sign-in. It sends the content you asked for, such as questions and slides, can read your items and results, and can start, steer and end a live session when you ask. What Claude may do is set by the permissions you choose at sign-in, and you can disconnect at any time in RiLiFi under Settings, Apps.
+The skills are text only. They run no code and send nothing by themselves. When you ask Claude to make or read something, Claude uses the RiLiFi connector at `https://api.rilifi.com/mcp` with your RiLiFi sign-in. It sends the content you asked for, such as questions and slides, can search photos or add a picture from a link, can read your items and results, and can start, steer and end a live session when you ask. What Claude may do is set by the permissions you choose at sign-in, and you can disconnect at any time in RiLiFi under Settings, Apps.
 
 - [Privacy](https://rilifi.com/privacy)
 - [Terms](https://rilifi.com/terms)
