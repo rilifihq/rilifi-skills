@@ -1,0 +1,15 @@
+{
+  "name": "rilifi-skills",
+  "displayName": "RiLiFi Skills",
+  "version": "1.0.0",
+  "description": "Make lessons, live quizzes and meetings where people answer on their phones, run them live, and read what the answers mean. Works with your RiLiFi account.",
+  "author": { "name": "RiLiFi", "url": "https://rilifi.com" },
+  "homepage": "https://rilifi.com",
+  "license": "MIT",
+  "keywords": ["quiz", "poll", "presentation", "lesson", "meeting", "survey", "education"],
+  "icon": "./icon.png",
+  "documentationUrl": "https://rilifi.com/help/ai-apps",
+  "supportUrl": "https://rilifi.com/contact",
+  "privacyPolicyUrl": "https://rilifi.com/privacy",
+  "termsOfServiceUrl": "https://rilifi.com/terms"
+}
