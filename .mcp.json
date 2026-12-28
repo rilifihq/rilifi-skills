@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "rilifi": {
+      "type": "http",
+      "url": "https://api.rilifi.com/mcp"
+    }
+  }
+}
