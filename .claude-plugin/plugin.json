@@ -7,7 +7,7 @@
   "homepage": "https://rilifi.com",
   "license": "MIT",
   "keywords": ["quiz", "poll", "presentation", "lesson", "meeting", "survey", "education"],
-  "icon": "./icon.png",
+  "icon": "./.claude-plugin/icon.png",
   "documentationUrl": "https://rilifi.com/help/ai-apps",
   "supportUrl": "https://rilifi.com/contact",
   "privacyPolicyUrl": "https://rilifi.com/privacy",
