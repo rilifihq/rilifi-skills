@@ -26,6 +26,20 @@ Five skills that help Claude make and run good live sessions in [RiLiFi](https:/
 
 Step by step help: [rilifi.com/help/ai-apps](https://rilifi.com/help/ai-apps)
 
+## What the RiLiFi tools can do
+
+The plugin uses the RiLiFi connector. When you ask, its tools can do this in your RiLiFi account:
+
+- **Create and change:** items, folders, your name and your language.
+- **Publish:** start a live session or open a form. Anyone with the link or PIN can answer.
+- **Send:** email an invitation to each person you add to a folder.
+- **Change access:** add people to a folder, change what they may do, or remove them.
+- **Delete:** slides, questions, whole items, and folders with everything in them. This cannot be undone. Deleting an item or a folder shows a preview first.
+- **Run a session:** move it forward, end it, and approve or remove audience questions.
+- **Read:** your items, results and reports. People appear as Person 1, Person 2 unless you allow names.
+
+The tools cannot make payments or change your password, email, plan or billing.
+
 ## What data it uses
 
 The skills are text only. They run no code and send nothing by themselves. When you ask Claude to make or read something, Claude uses the RiLiFi connector at `https://api.rilifi.com/mcp` with your RiLiFi sign-in. It sends the content you asked for, such as questions and slides, can search photos or add a picture from a link, can read your items and results, and can start, steer and end a live session when you ask. What Claude may do is set by the permissions you choose at sign-in, and you can disconnect at any time in RiLiFi under Settings, Apps.
