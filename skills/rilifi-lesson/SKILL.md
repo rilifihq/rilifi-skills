@@ -47,7 +47,7 @@ Put `notes` on every slide a teacher talks over: what to say in two or three sho
 
 ## 5. Build it
 
-1. Call `get_formats` with names `["presentation"]` and follow its guide. It has the slide designs and what makes a deck look good.
+1. Call `get_formats` with names `["presentation"]`. It lists the slide types, their fields and the ready-made designs you can use.
 2. Every slide that explains something shows that thing, because learners remember what they saw. For a process, draw it with an `art` element on the slide's `canvas`: rain, a hill, a river running into the sea, each part labelled. For numbers, a chart. For things people know by sight, a real picture. Or a `scene` that means the same. Words next to a plain circle are not finished, and a picture that shows something else is worse than none.
 3. Send the whole deck in one `create_item` call.
 4. The reply lists what looks wrong. Fix all of it with `edit_slides`, also slides it calls plain, before you show the deck to the user. Set `finished` to true on the last change.
