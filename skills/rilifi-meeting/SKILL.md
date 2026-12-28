@@ -48,7 +48,7 @@ People join once. So everything that happens in one meeting goes in one deck: th
 
 ## 5. Build it
 
-1. Call `get_formats` with names `["presentation"]` and follow its guide for the look.
+1. Call `get_formats` with names `["presentation"]`. It lists the slide types, their fields and the ready-made designs you can use.
 2. Every `title` and `content` slide gets a design in the first call: a `scene`, a `design` word, or a `canvas` with a `chart` of the real numbers or an `art` drawing. This includes the closing slides (decisions, who does what, thank you), which are easy to forget and are on the screen the longest. Use the same colours all through and no layout twice in a row. A deck with only words is not finished. Slides that collect votes can stay calm.
 3. Put short `notes` on the slides: what to say, and what to ask when the result is on the screen.
 4. Send the whole deck in one `create_item` call, fix everything the reply lists with `edit_slides`, also slides it calls plain, and set `finished` to true on the last change.
