@@ -26,7 +26,6 @@ Call `get_live_state` once, then `wait_for_update` with the cursor from the last
 - An action with `endsSession`, or one that answers with a question to confirm, needs the user's yes first. Then send it again with the `confirmToken`.
 - If it says the screen is not open, give the screen link again.
 - If it says the host stopped co-hosting, stop, say so, and do not try again. The user can go on from the screen.
-
 - The short reply has no counts for each answer. When the results are shown, send `detail` "full" with the step, or call `get_live_state` once, so you can say how many were right and which wrong answer was popular. When the time runs out the screen can show the answer by itself; then the step says it is already done, which is fine.
 
 After a step answer in one or two lines: where we are, the number that matters, and what comes next. For example: "Question 3 shown. 14 of 22 right, 6 chose Mount Etna. Worth a word before you go on. Say next when ready."
